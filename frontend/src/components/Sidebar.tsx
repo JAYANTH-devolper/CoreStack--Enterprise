@@ -17,7 +17,7 @@ const Sidebar = ({ currentModule, setCurrentModule }: { currentModule: string, s
   return (
     <div className="glass-panel" style={{ width: '250px', height: '100vh', margin: '0', borderRadius: '0', borderRight: '1px solid var(--glass-border)', padding: '24px', display: 'flex', flexDirection: 'column', gap: '20px' }}>
       <div style={{ fontSize: '1.5rem', fontWeight: 700, letterSpacing: '1px', marginBottom: '40px' }}>
-        Core Stack Enterprises
+        WorkSphere
       </div>
       
       <nav style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>

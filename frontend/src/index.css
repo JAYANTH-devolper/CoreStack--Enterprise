@@ -171,6 +171,92 @@ main h5 {
     margin: 0;
 }
 
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+    background: radial-gradient(circle at top left, rgba(79, 140, 255, 0.18), transparent 18%), radial-gradient(circle at bottom right, rgba(16, 185, 129, 0.12), transparent 20%);
+}
+
+.login-card {
+    width: min(520px, 100%);
+    padding: 32px;
+    border-radius: 24px;
+    background: rgba(10, 19, 33, 0.95);
+    box-shadow: 0 32px 80px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.login-card h2 {
+    margin-bottom: 12px;
+    font-size: 2rem;
+}
+
+.login-subtitle {
+    margin-bottom: 24px;
+    color: var(--text-muted);
+    font-size: 0.96rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    color: var(--text-main);
+    font-size: 0.95rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-main);
+}
+
+.form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.login-button {
+    width: 100%;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: var(--accent);
+    color: #ffffff;
+    margin-top: 8px;
+}
+
+.login-footer {
+    margin-top: 24px;
+    display: grid;
+    gap: 8px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.login-footer strong {
+    color: var(--text-main);
+}
+
+.error-message {
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: rgba(239, 68, 68, 0.14);
+    color: #fda4af;
+}
+
 header h1 {
     letter-spacing: -0.03em;
     font-size: clamp(2rem, 2.4vw, 2.8rem);

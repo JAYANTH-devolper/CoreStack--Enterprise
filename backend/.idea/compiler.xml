@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="legal" />
+        <module name="hrms" />
+        <module name="timesheet" />
+        <module name="pm" />
+        <module name="finance" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="finance" options="-parameters" />
+      <module name="hrms" options="-parameters" />
+      <module name="legal" options="-parameters" />
+      <module name="pm" options="-parameters" />
+      <module name="timesheet" options="-parameters" />
+    </option>
+  </component>
+</project>
